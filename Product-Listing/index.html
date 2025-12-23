@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Products</title>
+</head>
+<body>
+
+<select onchange="filterCategory(this.value)">
+  <option value="all">All</option>
+  <option value="electronics">Electronics</option>
+  <option value="fashion">Fashion</option>
+</select>
+
+<select onchange="sortPrice(this.value)">
+  <option value="default">Sort</option>
+  <option value="low">Low to High</option>
+  <option value="high">High to Low</option>
+</select>
+
+<div id="products"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
